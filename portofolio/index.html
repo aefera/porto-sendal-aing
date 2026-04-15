@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Visual | Foto & Video</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script src="script.js"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="antialiased selection:bg-primary selection:text-dark">
+    
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-dark/95 backdrop-blur-md border-b border-white/5 py-4" id="navbar">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex-shrink-0">
+          </div>
+
+          <div class="hidden md:block">
+            <div class="ml-10 flex items-baseline space-x-8 text-gray-300">
+              <a href="#beranda" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Beranda</a>
+              <a href="#tentang" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Tentang</a>
+              <a href="#tugas" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Proyek IT</a>
+              <a href="#kontak" class="hover:text-primary transition-colors px-3 py-2 text-sm font-medium">Kontak</a>
+            </div>
+          </div>
+
+          <div class="md:hidden flex items-center">
+            <button id="mobile-menu-btn" class="text-gray-300">
+              <i class="ph ph-list text-3xl"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section id="beranda" class="min-h-screen flex items-center justify-center pt-32 pb-20 relative overflow-hidden">
+      <div class="absolute top-40 left-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl -z-10"></div>
+
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full text-center lg:text-left">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+          <div class="flex-1 fade-in-up">
+            <h1 class="text-6xl lg:text-8xl font-black tracking-tighter mb-4 leading-none">
+              Saya <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Ahmad Fakhri</span>
+            </h1>
+            <p class="text-gray-400 text-xl mb-8 max-w-xl leading-relaxed">
+              Seorang pelajar yang mengekspresikan diri lewat lensa kamera dan potongan video. Web ini adalah perpaduan hobi dan tugas IT sekolah saya.
+            </p>
+          </div>
+          <div class="flex-1 flex justify-center fade-in-up delay-200">
+            <div class="relative group">
+              <img
+                src="/foto/pp.jpg"
+                class="w-80 h-80 lg:w-[450px] lg:h-[450px] object-cover rounded-3xl grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl"
+                alt="Profile/Camera"
+              />
+              <div class="absolute -bottom-6 -right-6 bg-primary p-6 rounded-2xl hidden lg:block shadow-xl">
+                <i class="ph ph-aperture text-dark text-4xl"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tugas" class="py-32 bg-darker">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="mb-16 fade-in-up">
+          <p class="text-primary font-bold text-sm mb-2 tracking-widest uppercase">Recent Work</p>
+          <h2 class="text-5xl font-black">Project Saya</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          
+          <div class="bg-cardBg p-10 rounded-[40px] relative overflow-hidden group hover:bg-slate-800 transition-colors duration-300 fade-in-up delay-100">
+            <span class="card-number">01</span>
+            <div class="relative z-10 pt-12">
+              <h3 class="text-2xl font-bold mb-4">Jadwal Sholat</h3>
+              <p class="text-gray-400 leading-relaxed mb-8">
+                Website informasi jadwal sholat yang akurat dengan integrasi API real-time untuk kemudahan beribadah.
+              </p>
+              <a href="#" class="inline-flex items-center gap-2 bg-primary text-dark px-6 py-3 rounded-full font-bold text-sm hover:bg-white hover:scale-105 transition-all duration-300">
+                Lihat Project <i class="ph ph-arrow-up-right"></i>
+              </a>
+              <div class="flex gap-2 mt-10 text-xs font-bold uppercase tracking-tighter text-primary/60">
+                <span>#TugasIT</span>
+                <span>#JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-cardBg p-10 rounded-[40px] relative overflow-hidden group hover:bg-slate-800 transition-colors duration-300 fade-in-up delay-200">
+            <span class="card-number">02</span>
+            <div class="relative z-10 pt-12">
+              <h3 class="text-2xl font-bold mb-4">Portfolio Personal</h3>
+              <p class="text-gray-400 leading-relaxed mb-8">
+                Website portofolio modern yang dirancang untuk menampilkan harmoni antara kodingan dan karya visual.
+              </p>
+              <a href="#" class="inline-flex items-center gap-2 bg-primary text-dark px-6 py-3 rounded-full font-bold text-sm hover:bg-white hover:scale-105 transition-all duration-300">
+                Lihat Project <i class="ph ph-arrow-up-right"></i>
+              </a>
+              <div class="flex gap-2 mt-10 text-xs font-bold uppercase tracking-tighter text-primary/60">
+                <span>#TugasIT</span>
+                <span>#UI_Design</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="py-24">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row gap-12 items-center">
+          <div class="flex-1 space-y-6">
+            <h2 class="text-4xl font-bold">Tentang Saya</h2>
+            <p class="text-gray-400 leading-relaxed">
+              Meskipun saya mengerjakan berbagai proyek IT, *passion* saya yang sesungguhnya ada pada bidang visual. Fotografi dan videografi bukan sekadar hobi, melainkan cara saya merekam cerita hidup.
+            </p>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="p-4 bg-cardBg rounded-2xl border border-gray-800">
+                <h4 class="font-bold text-primary">Fotografi</h4>
+                <p class="text-sm text-gray-500">Street & Landscape</p>
+              </div>
+              <div class="p-4 bg-cardBg rounded-2xl border border-gray-800">
+                <h4 class="font-bold text-primary">Videografi</h4>
+                <p class="text-sm text-gray-500">Cinematic Storytelling</p>
+              </div>
+            </div>
+            <div class="pt-4">
+              <a href="https://www.instagram.com/aefer.raw/" target="_blank" class="inline-flex items-center gap-2 text-primary hover:underline font-bold">
+                Lihat Galeri Instagram Saya <i class="ph ph-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+          <div class="flex-1">
+            <img src="foto/DSC_0659.jpg" class="rounded-[40px] border border-gray-800 shadow-2xl grayscale hover:grayscale-0 transition-all duration-500" alt="Work Gallery" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="py-20 bg-darker">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <h2 class="text-4xl font-bold mb-8">Hubungi Saya</h2>
+        <div class="flex justify-center gap-8">
+          <a href="https://instagram.com/aefer.raw" target="_blank" class="text-4xl hover:text-primary transition-all hover:scale-110"><i class="ph ph-instagram-logo"></i></a>
+          <a href="#" class="text-4xl hover:text-primary transition-all hover:scale-110"><i class="ph ph-youtube-logo"></i></a>
+          <a href="mailto:email@anda.com" class="text-4xl hover:text-primary transition-all hover:scale-110"><i class="ph ph-envelope"></i></a>
+        </div>
+        <p class="mt-12 text-gray-500 text-sm italic">Dibuat untuk memenuhi tugas mata pelajaran IT.</p>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
